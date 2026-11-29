@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thallium (Tl - 81) | Quang Phổ Xanh Lục 535.0 nm, Cặp Trơ & Tinh Thể Nhấp Nháy</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Space Grotesk', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        lab: {
+                            950: '#070b12',
+                            900: '#0d1422',
+                            800: '#142035',
+                            700: '#1e304e',
+                        },
+                        tlemerald: {
+                            300: '#6ee7b7',
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        },
+                        tlcyan: {
+                            300: '#67e8f9',
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                        },
+                        tlamber: {
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        },
+                        tlviolet: {
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                        },
+                        tlrose: {
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #070b12;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        /* Lưới nền phòng thí nghiệm hiện đại */
+        .lab-grid {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(16, 185, 129, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(6, 182, 212, 0.035) 1px, transparent 1px);
+        }
+
+        /* Hiệu ứng phát sáng thẻ nguyên tố Thallium */
+        .tl-card-glow {
+            box-shadow: 0 0 54px rgba(16, 185, 129, 0.24), inset 0 0 28px rgba(6, 182, 212, 0.1);
+            background: linear-gradient(145deg, rgba(20, 32, 53, 0.96), rgba(7, 11, 18, 0.99));
+        }
+
+        .tl-card-glow:hover {
+            box-shadow: 0 0 76px rgba(16, 185, 129, 0.38), inset 0 0 34px rgba(245, 158, 11, 0.14);
+        }
+
+        /* Thanh trượt tùy chỉnh */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #10b981;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 0 12px rgba(16, 185, 129, 0.85);
+            border: 2px solid #070b12;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #1e304e;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="lab-grid antialiased selection:bg-tlemerald-400 selection:text-lab-950">
+
+    <!-- 1. THANH ĐIỀU HƯỚNG (NAVBAR) -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-lab-950/85 border-b border-lab-700/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tlemerald-400 via-tlcyan-400 to-tlemerald-600 flex items-center justify-center text-lab-950 font-extrabold font-mono text-sm shadow-lg shadow-tlemerald-500/25 group-hover:scale-105 transition-transform">
+                        81 Tl
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-white tracking-wide">THALLIUM</span>
+                        <span class="text-xs font-mono text-tlemerald-400 ml-1.5 px-1.5 py-0.5 rounded bg-tlemerald-500/10 border border-tlemerald-500/30">Tali • Z = 81</span>
+                    </div>
+                </a>
+
+                <!-- Các liên kết điều hướng -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#atom-model" class="hover:text-tlemerald-400 transition-colors">Mô hình nguyên tử</a>
+                    <a href="#properties" class="hover:text-tlemerald-400 transition-colors">Tính chất & Pha</a>
+                    <a href="#tl-lab" class="hover:text-tlemerald-400 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-tlemerald-400 transition-colors">Ứng dụng & Lịch sử</a>
+                </nav>
+
+                <!-- Nút truy cập phòng thí nghiệm -->
+                <a href="#tl-lab" class="px-3.5 py-2 rounded-lg bg-tlemerald-500/15 hover:bg-tlemerald-500/25 text-tlemerald-300 border border-tlemerald-500/40 text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-atom"></i>
+                    <span>Phòng thí nghiệm Tl</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO BANNER & THẺ NGUYÊN TỐ TUẦN HOÀN Tl (81) -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Hào quang trang trí -->
+        <div class="absolute top-12 left-1/4 w-96 h-96 bg-tlemerald-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 bg-tlcyan-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Cột giới thiệu -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-lab-800/90 border border-tlemerald-400/35 text-tlemerald-300 text-xs font-mono uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-tlemerald-400 animate-ping"></span>
+                        Nhóm 13 • Kim loại sau chuyển tiếp • Chu kỳ 6
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Nguyên tố <span class="text-transparent bg-clip-text bg-gradient-to-r from-tlemerald-300 via-tlcyan-300 to-tlamber-300">Thallium</span>
+                        <span class="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2">
+                            Vạch quang phổ xanh lục 535.0 nm, hiệu ứng cặp trơ 6s² & tinh thể nhấp nháy NaI(Tl)
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <strong class="text-white">Thallium (Tali)</strong> là kim loại sau chuyển tiếp mềm, nặng thuộc nhóm 13, chu kỳ 6 với cấu hình electron <span class="font-mono text-tlcyan-300">[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹</span> và khối lượng nguyên tử chuẩn <strong class="text-tlemerald-300">204.38 u</strong>. Do <strong class="text-tlamber-300">hiệu ứng cặp trơ 6s²</strong>, trạng thái oxi hóa <strong class="text-tlemerald-300">+1</strong> chiếm ưu thế và bền vững hơn nhiều so với <strong class="text-tlviolet-300">+3</strong>. Nguyên tố này nổi tiếng với <strong class="text-tlemerald-300">vạch quang phổ phát xạ xanh lục 535.0 nm</strong> rực rỡ và vai trò hoạt hóa trong tinh thể nhấp nháy <strong class="text-tlcyan-300">NaI(Tl)</strong>.
+                    </p>
+
+                    <!-- Các huy hiệu đặc trưng -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-tlemerald-400/40 text-tlemerald-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-knife text-tlemerald-400"></i>
+                            Kim loại mềm • Cắt bằng dao
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-tlcyan-400/45 text-tlcyan-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-rainbow text-tlcyan-300"></i>
+                            Quang phổ xanh lá 535.0 nm
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-tlamber-400/45 text-tlamber-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-shield-halved text-tlamber-300"></i>
+                            Hiệu ứng cặp trơ +1 / +3
+                        </span>
+                    </div>
+
+                    <!-- Nút điều hướng hành động -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#atom-model" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-tlemerald-500 to-tlcyan-500 hover:from-tlemerald-400 hover:to-tlcyan-400 text-lab-950 font-bold shadow-lg shadow-tlemerald-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-atom"></i>
+                            Khám phá nguyên tử 81e⁻
+                        </a>
+                        <a href="#tl-lab" class="px-6 py-3.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-white font-semibold border border-lab-700 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-flask-vial text-tlemerald-300"></i>
+                            Vào phòng thí nghiệm
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Thẻ nguyên tố tuần hoàn Tl (81) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-76 sm:w-84 rounded-3xl p-6 border-2 border-tlemerald-400/60 tl-card-glow transition-all duration-500 animate-float">
+                        <!-- Hàng trên: Số hiệu & Phân bố electron 6 lớp (2, 8, 18, 32, 18, 3) -->
+                        <div class="flex justify-between items-start font-mono">
+                            <div>
+                                <span class="text-4xl font-extrabold text-tlemerald-400">81</span>
+                                <span class="block text-xs text-slate-400 mt-1">Nhóm 13 • Chu kỳ 6</span>
+                            </div>
+                            <div class="text-right text-xs text-slate-300 leading-tight bg-lab-950/80 px-2.5 py-1.5 rounded-xl border border-lab-700">
+                                <div>2</div>
+                                <div>8</div>
+                                <div>18</div>
+                                <div class="text-tlcyan-300 font-bold">32 <span class="text-[10px] font-normal">(4f¹⁴)</span></div>
+                                <div class="text-slate-200">18 <span class="text-[10px] font-normal">(5d¹⁰)</span></div>
+                                <div class="text-tlamber-300 font-bold">3 <span class="text-[10px] font-normal">(6s²6p¹)</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Ký hiệu hóa học Tl -->
+                        <div class="my-5 text-center relative">
+                            <div class="absolute inset-0 bg-tlemerald-400/15 blur-2xl rounded-full"></div>
+                            <div class="relative text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white via-tlemerald-200 to-tlcyan-300 drop-shadow">
+                                Tl
+                            </div>
+                            <div class="mt-2 text-2xl font-bold text-white tracking-wide">Thallium <span class="text-base font-normal text-slate-400">(Tali)</span></div>
+                            <div class="text-xs font-mono text-tlemerald-300 mt-1">Kim loại sau chuyển tiếp • Khối p</div>
+                        </div>
+
+                        <!-- Nguyên tử khối & Cấu hình electron -->
+                        <div class="pt-4 border-t border-lab-700/80 flex justify-between items-center font-mono text-sm">
+                            <div>
+                                <span class="text-slate-400 text-xs block">Nguyên tử khối</span>
+                                <span class="text-white font-bold text-base">204.38 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 text-xs block">Cấu hình e⁻</span>
+                                <span class="text-tlamber-300 font-bold">[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹</span>
+                            </div>
+                        </div>
+
+                        <!-- Mức oxi hóa +1 và +3 -->
+                        <div class="mt-4 p-3 rounded-xl bg-lab-950/85 border border-lab-700 flex items-center justify-between text-xs font-mono">
+                            <span class="text-slate-400">Mức oxi hóa:</span>
+                            <span class="px-2.5 py-0.5 rounded bg-tlemerald-500/20 text-tlemerald-300 border border-tlemerald-400/40 font-bold">+1 (Bền) & +3</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MÔ HÌNH NGUYÊN TỬ 2D CANVAS TƯƠNG TÁC (81e⁻) -->
+    <section id="atom-model" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-tlemerald-400">Mô phỏng quỹ đạo Bohr 2D</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Cấu Trúc Nguyên Tử Thallium (81e⁻)</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Hạt nhân Thallium có <strong class="text-tlemerald-300">81 proton</strong> và số neutron thay đổi theo đồng vị bền: mặc định <strong class="text-white">²⁰⁵Tl (124 neutron)</strong> hoặc chuyển sang <strong class="text-tlcyan-300">²⁰³Tl (122 neutron)</strong>, bao quanh bởi 6 lớp vỏ (<span class="font-mono text-tlemerald-300">K:2, L:8, M:18, N:32, O:18, P:3</span>). Hãy thử chuyển trạng thái <strong class="text-tlemerald-300">Tl⁰</strong>, <strong class="text-tlamber-300">Tl⁺</strong> (mất <span class="font-mono">6p¹</span>) và <strong class="text-tlviolet-300">Tl³⁺</strong> (mất <span class="font-mono">6s²6p¹</span>).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-lab-950/90 border border-lab-700/70 rounded-3xl p-4 sm:p-8 shadow-2xl">
+
+                <!-- Khung Canvas mô hình nguyên tử -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-lab-900/85 border border-lab-800 overflow-hidden flex items-center justify-center" style="min-height: 470px;">
+                    <canvas id="atomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Thông tin hạt nhân đồng vị & trạng thái ion -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1">
+                        <div id="isotopeBadge" class="text-slate-300">Hạt nhân: <span class="text-tlemerald-300 font-bold">81p⁺</span> • <span class="text-slate-200 font-bold">124n⁰</span> <span class="text-tlamber-300">(²⁰⁵Tl)</span></div>
+                        <div id="atomStateBadge" class="text-tlcyan-300 font-bold">Trạng thái: Trung hòa Tl⁰ (81e⁻ • [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹)</div>
+                    </div>
+
+                    <!-- Chú thích màu hạt -->
+                    <div class="absolute bottom-3 left-3 bg-lab-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-lab-800 text-xs font-mono flex flex-wrap gap-3">
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tlemerald-400 inline-block"></span>Proton (81)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-300 inline-block"></span>Neutron (<span id="legendNeutronCount">124</span>)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tlamber-400 inline-block"></span>Cặp trơ 6s²</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tlcyan-400 inline-block"></span>e⁻ hóa trị 6p¹</span>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển tương tác -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-4">
+                        <h3 class="font-bold text-white flex items-center gap-2 text-lg">
+                            <i class="fa-solid fa-sliders text-tlemerald-400"></i>
+                            Điều khiển mô hình nguyên tử
+                        </h3>
+
+                        <!-- Chọn đồng vị 205Tl (124n) và 203Tl (122n) -->
+                        <div class="space-y-1.5">
+                            <div class="text-xs font-mono text-slate-400 uppercase">Đồng vị hạt nhân bền</div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button id="iso205Btn" onclick="setIsotope('205')" class="py-2 px-3 rounded-xl bg-tlemerald-400 text-lab-950 font-extrabold text-xs transition">
+                                    ²⁰⁵Tl (81p⁺, 124n⁰)
+                                </button>
+                                <button id="iso203Btn" onclick="setIsotope('203')" class="py-2 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    ²⁰³Tl (81p⁺, 122n⁰)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chọn trạng thái nguyên tử / ion: Tl0, Tl+, Tl3+ -->
+                        <div class="space-y-1.5">
+                            <div class="text-xs font-mono text-slate-400 uppercase">Trạng thái nguyên tử & Ion hóa</div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button id="stateTl0Btn" onclick="setAtomOxState('TL0')" class="py-2 px-2 rounded-xl bg-tlcyan-400 text-lab-950 font-extrabold text-xs transition">
+                                    Tl⁰ (81e⁻)
+                                </button>
+                                <button id="stateTl1Btn" onclick="setAtomOxState('TL1')" class="py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    Tl⁺ (80e⁻)
+                                </button>
+                                <button id="stateTl3Btn" onclick="setAtomOxState('TL3')" class="py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    Tl³⁺ (78e⁻)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Nút nổi bật lớp hóa trị ngoài cùng (6s2 6p1) & Ẩn/hiện nhãn lớp vỏ -->
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button id="highlightValenceBtn" class="py-2.5 px-3 rounded-xl bg-tlamber-500/15 hover:bg-tlamber-500/25 text-tlamber-300 border border-tlamber-400/45 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-sparkles"></i>
+                                <span id="highlightValenceLabel">Soi 6s² 6p¹</span>
+                            </button>
+                            <button id="toggleLabelsBtn" class="py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-600 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-tag text-tlcyan-300"></i>
+                                <span id="toggleLabelsLabel">Ẩn nhãn K-P</span>
+                            </button>
+                        </div>
+
+                        <!-- Nút Tạm dừng / Tiếp tục (Pause / Play) -->
+                        <button id="toggleAtomBtn" class="w-full py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-white text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-pause" id="toggleAtomIcon"></i>
+                            <span id="toggleAtomText">Pause quỹ đạo</span>
+                        </button>
+
+                        <!-- Thanh trượt tốc độ quay (0.2x - 2.5x) -->
+                        <div class="pt-1">
+                            <div class="flex justify-between text-xs font-mono mb-2">
+                                <span class="text-slate-400">Tốc độ quay electron</span>
+                                <span id="atomSpeedVal" class="text-tlemerald-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="atomSpeedSlider" min="0.2" max="2.5" step="0.1" value="1.0" class="w-full">
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố 6 lớp vỏ (2, 8, 18, 32, 18, 3) -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800">
+                        <div class="flex justify-between items-center mb-3">
+                            <h4 class="text-xs font-mono uppercase text-slate-400">Phân bố 6 lớp vỏ</h4>
+                            <span id="liveElectronCountText" class="text-xs font-mono font-bold text-tlemerald-400">Tổng: 81e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-6 gap-1.5 text-center font-mono text-xs">
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">K</div>
+                                <div class="text-white font-bold text-sm mt-0.5">2</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">L</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">M</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-tlcyan-500/15 border border-tlcyan-400/40">
+                                <div class="text-tlcyan-300">N</div>
+                                <div class="text-tlcyan-300 font-bold text-sm mt-0.5">32</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">O</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div id="shellPBox" class="p-2 rounded-lg bg-tlamber-500/20 border border-tlamber-400 transition-all">
+                                <div class="text-tlamber-300">P</div>
+                                <div id="shellPCount" class="text-tlamber-300 font-bold text-sm mt-0.5">3</div>
+                            </div>
+                        </div>
+                        <p id="atomStateExplanation" class="text-xs text-slate-400 mt-3 leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-tlemerald-400 mr-1"></i>
+                            <strong>Tl⁰</strong> có 81e⁻ ([Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹). Khi chuyển sang <strong>Tl⁺</strong> (80e⁻), electron <span class="font-mono">6p¹</span> tách ra dễ dàng, còn cặp <span class="font-mono">6s²</span> bị co kéo tương đối tính nên khó tách hơn, chỉ tách khi lên <strong>Tl³⁺</strong> (78e⁻).
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. THÔNG SỐ VẬT LÝ HÓA HỌC & BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C ĐẾN 1800°C) -->
+    <section id="properties" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-tlemerald-400">Nhiệt động lực học & Tinh thể học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Thông Số Khoa Học & Buồng Chuyển Pha</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Ở nhiệt độ thường, Thallium mang mạng tinh thể <strong class="text-tlemerald-300">lục giác xếp chặt (HCP)</strong>; khi gia nhiệt tới khoảng <strong class="text-tlamber-300">~234 °C</strong>, pha rắn chuyển sang mạng <strong class="text-tlcyan-300">lập phương tâm khối (BCC)</strong> trước khi nóng chảy ở <strong class="text-tlamber-300">304 °C</strong> và hóa hơi ở <strong class="text-tlcyan-300">1473 °C</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Bảng thông số chuẩn -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-table-list text-tlemerald-400"></i>
+                        Bảng Thông Số Vật Lý & Hóa Học Chuẩn
+                    </h3>
+                    <div class="divide-y divide-lab-800 text-sm">
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Số hiệu nguyên tử</span>
+                            <span class="font-mono font-bold text-tlemerald-400">81 (Tl)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Khối lượng nguyên tử chuẩn</span>
+                            <span class="font-mono font-bold text-white">204.38 u</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ nóng chảy</span>
+                            <span class="font-mono font-bold text-tlamber-300">304 °C (577 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ sôi</span>
+                            <span class="font-mono font-bold text-tlcyan-300">1473 °C (1746 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Khối lượng riêng (ở 20 °C)</span>
+                            <span class="font-mono font-bold text-white">11.85 g/cm³</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Cấu trúc tinh thể</span>
+                            <span class="font-mono font-bold text-tlemerald-300 text-right">HCP (→ BCC ở ~234 °C)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Độ âm điện (Pauling)</span>
+                            <span class="font-mono font-bold text-white">1.62</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Bán kính nguyên tử</span>
+                            <span class="font-mono font-bold text-tlcyan-300">171 pm</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buồng mô phỏng 2D Canvas chuyển pha (-200°C đến 1800°C) -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-temperature-high text-tlemerald-400"></i>
+                                Buồng Chuyển Pha Nhiệt Độ (-200°C → 1800°C)
+                            </h3>
+                            <span id="phaseBadge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-tlemerald-500/15 text-tlemerald-300 border border-tlemerald-400/40">
+                                THỂ RẮN (MẠNG HCP)
+                            </span>
+                        </div>
+
+                        <!-- Canvas hạt nguyên tử Thallium -->
+                        <div class="relative rounded-2xl bg-lab-950 border border-lab-800 overflow-hidden mb-5" style="height: 265px;">
+                            <canvas id="phaseCanvas" class="w-full h-full block"></canvas>
+                            <div id="phaseDescOverlay" class="absolute bottom-3 left-3 right-3 bg-lab-900/90 backdrop-blur px-3 py-2 rounded-xl border border-lab-700 text-xs text-slate-300">
+                                Ở 20°C (< 234°C), các nguyên tử Thallium sắp xếp theo mạng lục giác xếp chặt (HCP) với dao động nhiệt nhẹ.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thanh trượt nhiệt độ (-200°C đến 1800°C) -->
+                    <div class="space-y-4 bg-lab-950/75 p-4 rounded-2xl border border-lab-800">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-400 uppercase">Điều chỉnh nhiệt độ</span>
+                            <div class="font-mono text-xl font-extrabold text-tlemerald-300">
+                                <span id="tempDisplay">20</span> °C <span class="text-xs text-slate-400 font-normal">(<span id="kelvinDisplay">293</span> K)</span>
+                            </div>
+                        </div>
+
+                        <input type="range" id="tempSlider" min="-200" max="1800" step="5" value="20" class="w-full">
+
+                        <!-- 5 nút mốc nhanh: 20°C Rắn HCP, 250°C Rắn BCC, 304°C Nóng chảy, 1473°C Bay hơi, 1650°C Khí Tl -->
+                        <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 pt-1">
+                            <button onclick="setTemp(20)" class="py-1.5 px-1.5 rounded-lg bg-tlemerald-500/15 hover:bg-tlemerald-500/25 text-[11px] font-mono text-tlemerald-300 border border-tlemerald-500/35 transition">
+                                20°C Rắn HCP
+                            </button>
+                            <button onclick="setTemp(250)" class="py-1.5 px-1.5 rounded-lg bg-tlcyan-500/15 hover:bg-tlcyan-500/25 text-[11px] font-mono text-tlcyan-300 border border-tlcyan-500/35 transition">
+                                250°C Rắn BCC
+                            </button>
+                            <button onclick="setTemp(304)" class="py-1.5 px-1.5 rounded-lg bg-tlamber-500/15 hover:bg-tlamber-500/25 text-[11px] font-mono text-tlamber-300 border border-tlamber-500/35 transition">
+                                304°C Nóng chảy
+                            </button>
+                            <button onclick="setTemp(1473)" class="py-1.5 px-1.5 rounded-lg bg-tlviolet-500/15 hover:bg-tlviolet-500/25 text-[11px] font-mono text-tlviolet-300 border border-tlviolet-500/35 transition">
+                                1473°C Bay hơi
+                            </button>
+                            <button onclick="setTemp(1650)" class="py-1.5 px-1.5 rounded-lg bg-tlrose-500/15 hover:bg-tlrose-500/25 text-[11px] font-mono text-tlrose-400 border border-tlrose-500/35 transition col-span-2 sm:col-span-1">
+                                1650°C Khí Tl
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PHÒNG THÍ NGHIỆM THALLIUM TƯƠNG TÁC 3 CHẾ ĐỘ (2D CANVAS) -->
+    <section id="tl-lab" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-tlcyan-300">Phòng thí nghiệm tương tác 3 chế độ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Khám Phá Quang Phổ, Cặp Trơ & Tinh Thể Nhấp Nháy</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Thử nghiệm trực tiếp 3 hiện tượng đặc trưng của Thallium: <strong class="text-tlemerald-300">Quang phổ vạch xanh lục 535.0 nm</strong>, <strong class="text-tlamber-300">Hiệu ứng cặp trơ +1 / +3 & kết tủa vàng TlI</strong>, và <strong class="text-tlcyan-300">Đầu dò bức xạ nhấp nháy NaI(Tl) & hợp kim Tl–Hg</strong>.
+                </p>
+            </div>
+
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-4 sm:p-8 shadow-2xl space-y-6">
+
+                <!-- 3 nút chuyển chế độ thí nghiệm -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <button id="tlLabBtn1" onclick="selectTlLabMode(1)" class="py-3 px-4 rounded-xl bg-tlemerald-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-tlemerald-500/20">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                        <span>1. Quang phổ vạch xanh lục (535.0 nm)</span>
+                    </button>
+                    <button id="tlLabBtn2" onclick="selectTlLabMode(2)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-vial text-tlamber-300"></i>
+                        <span>2. Hiệu ứng cặp trơ & Hóa học +1 / +3</span>
+                    </button>
+                    <button id="tlLabBtn3" onclick="selectTlLabMode(3)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-radiation text-tlcyan-300"></i>
+                        <span>3. Cảm biến bức xạ NaI(Tl) & Tl–Hg</span>
+                    </button>
+                </div>
+
+                <!-- Thanh phương trình / Nguyên lý -->
+                <div class="p-4 rounded-2xl bg-lab-900 border border-lab-800 text-center space-y-1">
+                    <div id="tlLabSubtitle" class="text-xs font-mono text-slate-400 uppercase">PHÁT XẠ QUANG PHỔ NGUYÊN TỬ THALLIUM TRÊN NGỌN LỬA KHÍ</div>
+                    <div id="tlLabEquation" class="font-mono text-base sm:text-xl font-bold text-white">
+                        <span class="text-tlemerald-300">Tl* (trạng thái kích thích)</span> → <span class="text-white">Tl (trạng thái cơ bản)</span> + <span class="text-emerald-300">Photon λ = 535.0 nm (Xanh lục rực rỡ)</span>
+                    </div>
+                </div>
+
+                <!-- Khung Canvas mô phỏng phòng thí nghiệm -->
+                <div class="relative rounded-2xl overflow-hidden border border-lab-800 bg-lab-900" style="height: 400px;">
+                    <canvas id="tlLabCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Trạng thái góc trên trái -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1 max-w-md">
+                        <div>Trạng thái: <span id="tlLabStatus" class="text-tlemerald-300 font-bold">Ngọn lửa Thallium phát sáng xanh lục • Vạch 535.0 nm</span></div>
+                        <div id="tlLabSubStatus" class="text-slate-300">Từ tiếng Hy Lạp "thallos" (chồi non xanh tươi) • Kèm vạch 377.6 nm & 655.0 nm.</div>
+                    </div>
+
+                    <!-- Khu vực nút điều khiển động theo chế độ -->
+                    <div id="tlLabActions" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-wrap justify-center gap-3 w-full px-4">
+                        <!-- Cập nhật bằng JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Giải thích chi tiết cho từng chế độ -->
+                <div id="tlLabExplanation" class="p-4 rounded-2xl bg-lab-900/80 border border-lab-800 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-tlemerald-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích quang phổ 535.0 nm:</strong> Khi nguyên tử Thallium được kích thích trên ngọn lửa khí, chuyển dịch electron phát xạ photon mạnh ở bước sóng <strong>535.0 nm</strong> (vùng xanh lục sáng chói), tạo nên sắc xanh đặc trưng và giúp William Crookes nhận diện nguyên tố mới vào năm 1861; trên phổ kế cũng ghi nhận các vạch tham chiếu như <strong>377.6 nm</strong> (tử ngoại/tím) và <strong>655.0 nm</strong> (đỏ).
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ỨNG DỤNG THỰC TIỄN & LỊCH SỬ KHÁM PHÁ (1861) -->
+    <section id="applications" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+            <!-- Phần 6A: Lưới thẻ ứng dụng & lưu ý an toàn -->
+            <div>
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-tlemerald-400">Ứng dụng công nghệ & an toàn hóa chất</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Vai Trò Thực Tiễn & Lưu Ý An Toàn Của Thallium</h2>
+                    <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                        Từ đầu dò bức xạ tinh thể nhấp nháy đến quang học hồng ngoại và nguyên tắc kiểm soát an toàn nghiêm ngặt.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 1. Đầu dò bức xạ nhấp nháy NaI(Tl) -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-tlemerald-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-tlemerald-500/15 border border-tlemerald-400/35 flex items-center justify-center text-tlemerald-300 text-xl">
+                            <i class="fa-solid fa-radiation"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Đầu Dò Bức Xạ Nhấp Nháy NaI(Tl)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Tinh thể <strong>Natri Iodua pha tạp Thallium — NaI(Tl)</strong> hấp thụ tia gamma và tia X rồi phát ra các xung ánh sáng nhìn thấy (tím-xanh/xanh lục) tỉ lệ với năng lượng bức xạ, được ghép với ống nhân quang điện trong khảo sát địa chất, kiểm tra an ninh và chẩn đoán hạt nhân.
+                        </p>
+                    </div>
+
+                    <!-- 2. Thiết bị quang học hồng ngoại & kính chiết suất cao -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-tlcyan-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-tlcyan-500/15 border border-tlcyan-400/35 flex items-center justify-center text-tlcyan-300 text-xl">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Thiết Bị Quang Học Hồng Ngoại & Kính Chiết Suất Cao</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Các tinh thể halogenua như <strong>thallium bromoiodua (TlBr–TlI / KRS-5)</strong> truyền qua tốt bức xạ hồng ngoại bước sóng dài cho lăng kính, cửa sổ và quang học chuyên dụng; một số hệ thủy tinh đặc biệt bổ sung Thallium để tăng chiết suất.
+                        </p>
+                    </div>
+
+                    <!-- 3. Hợp kim & nhiệt kế nhiệt độ thấp Tl–Hg -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-tlamber-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-tlamber-500/15 border border-tlamber-400/35 flex items-center justify-center text-tlamber-300 text-xl">
+                            <i class="fa-solid fa-temperature-low"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Hợp Kim & Nhiệt Kế Nhiệt Độ Thấp (Tl–Hg)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Hỗn hợp/hợp kim <strong>Thallium – Thủy ngân (Tl–Hg)</strong> hạ thấp điểm đóng băng xuống khoảng <strong>~ -60 °C</strong> (thấp hơn thủy ngân nguyên chất ~ -38.8 °C), từng được ứng dụng trong các nhiệt kế đo nhiệt độ thấp chuyên dụng.
+                        </p>
+                    </div>
+
+                    <!-- 4. Lưu ý an toàn hóa chất & môi trường -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-tlrose-500/45 hover:border-tlrose-400/70 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-tlrose-500/15 border border-tlrose-400/40 flex items-center justify-center text-tlrose-400 text-xl">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Lưu Ý An Toàn Hóa Chất & Môi Trường</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Các hợp chất Thallium hòa tan (đặc biệt ở dạng <span class="font-mono text-tlamber-300">Tl⁺</span>) có <strong>độc tính cao</strong>: ion <span class="font-mono text-tlamber-300">Tl⁺</span> có bán kính và điện tích gần giống ion kali <span class="font-mono text-tlemerald-300">K⁺</span> nên dễ đi nhầm vào các kênh và enzyme phụ thuộc kali trong sinh vật, gây rối loạn thần kinh và mô. Vì vậy, việc nghiên cứu, sản xuất và xử lý chất thải chứa Thallium phải tuân thủ nghiêm ngặt quy định an toàn phòng thí nghiệm và bảo vệ môi trường.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phần 6B: Dòng thời gian lịch sử khám phá (1861 & 1862) -->
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-6">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-tlemerald-500/15 border border-tlemerald-400/40 text-tlemerald-300 font-mono text-xs font-bold">
+                        LỊCH SỬ KHÁM PHÁ • 1861 – 1862
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Từ Vạch Quang Phổ Xanh Lục Đến Kim Loại Thallium Tinh Khiết</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-2xl bg-lab-900 border border-lab-800 space-y-2.5">
+                        <div class="text-tlemerald-300 font-mono text-xs font-bold">NĂM 1861 • WILLIAM CROOKES</div>
+                        <h3 class="text-lg font-bold text-white">Phát Hiện Vạch Quang Phổ Xanh Lục 535.0 nm</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Năm 1861, nhà hóa học và vật lý học người Anh <strong>William Crookes</strong> sử dụng quang phổ kế để phân tích cặn/bã từ quá trình sản xuất axit sunfuric và quan sát thấy một vạch phát xạ màu <strong>xanh lục sáng rõ (535.0 nm)</strong> chưa từng ghi nhận. Ông đặt tên nguyên tố là <strong>thallium</strong>, xuất phát từ tiếng Hy Lạp cổ <em>thallos</em> nghĩa là <strong>"chồi non xanh tươi"</strong>.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-lab-900 border border-tlcyan-500/40 space-y-2.5">
+                        <div class="text-tlcyan-300 font-mono text-xs font-bold">NĂM 1862 • CLAUDE-AUGUSTE LAMY</div>
+                        <h3 class="text-lg font-bold text-white">Cô Lập & Xác Định Tính Chất Kim Loại</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                            Năm 1862, nhà hóa học người Pháp <strong>Claude-Auguste Lamy</strong> (cũng độc lập nghiên cứu mẫu vật tương tự) đã cô lập được <strong>kim loại Thallium tinh khiết</strong> ở dạng khối, xác định rõ các tính chất kim loại mềm, nặng, dễ cắt và lập hồ sơ hóa học đầy đủ hơn cho nguyên tố mới.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-lab-800 py-8 bg-lab-950 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-1.5">
+            <div class="font-mono text-slate-400">
+                NGUYÊN TỐ HÓA HỌC THALLIUM (Tl • Z = 81) — TÀI LIỆU KHOA HỌC TƯƠNG TÁC
+            </div>
+            <p>Mô phỏng nguyên tử 81e⁻ (²⁰⁵Tl / ²⁰³Tl • Tl⁰ / Tl⁺ / Tl³⁺), chuyển pha HCP/BCC/Lỏng/Khí (-200°C → 1800°C) và phòng thí nghiệm 535.0 nm, cặp trơ & NaI(Tl).</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT TÍCH HỢP TOÀN BỘ MÔ HÌNH TƯƠNG TÁC -->
+    <script>
+        /* =========================================================================
+           1. MÔ HÌNH NGUYÊN TỬ THALLIUM 2D CANVAS (81e⁻ • 205Tl / 203Tl • Tl0 / Tl+ / Tl3+)
+           ========================================================================= */
+        const atomCanvas = document.getElementById('atomCanvas');
+        const atomCtx = atomCanvas.getContext('2d');
+
+        let atomRunning = true;
+        let atomSpeed = 1.0;
+        let showAtomLabels = true;
+        let highlightValence = true;
+        let currentIsotope = '205'; // '205' (124n) hoặc '203' (122n)
+        let atomOxState = 'TL0'; // 'TL0', 'TL1', 'TL3'
+        let eject6p1 = 0; // 0..1
+        let eject6s2 = 0; // 0..1
+        let atomAngleOffset = 0;
+
+        // 6 lớp vỏ của Thallium: K(2), L(8), M(18), N(32), O(18), P(3: 6s2 6p1)
+        const shells = [
+            { name: 'K', count: 2,  speed: 0.028, color: '#cbd5e1' },
+            { name: 'L', count: 8,  speed: -0.021, color: '#94a3b8' },
+            { name: 'M', count: 18, speed: 0.016, color: '#64748b' },
+            { name: 'N', count: 32, speed: -0.012, color: '#22d3ee' },
+            { name: 'O', count: 18, speed: 0.010, color: '#94a3b8' },
+            { name: 'P', count: 3,  speed: 0.016, color: '#fbbf24', isValenceP: true }
+        ];
+
+        // Tạo các hạt Proton (81) và Neutron (124 mặc định / 122 cho 203Tl) đại diện trong hạt nhân
+        const nucleons = [];
+        for (let i = 0; i < 50; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const dist = Math.random() * 15;
+            nucleons.push({
+                dx: Math.cos(angle) * dist,
+                dy: Math.sin(angle) * dist,
+                isProton: i % 2 === 0,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+
+        function resizeAtomCanvas() {
+            const rect = atomCanvas.parentElement.getBoundingClientRect();
+            atomCanvas.width = rect.width;
+            atomCanvas.height = rect.height;
+        }
+
+        function setIsotope(iso) {
+            currentIsotope = iso;
+            const neutrons = iso === '205' ? 124 : 122;
+            const btn205 = document.getElementById('iso205Btn');
+            const btn203 = document.getElementById('iso203Btn');
+            const isoBadge = document.getElementById('isotopeBadge');
+            const legendN = document.getElementById('legendNeutronCount');
+
+            if (iso === '205') {
+                btn205.className = 'py-2 px-3 rounded-xl bg-tlemerald-400 text-lab-950 font-extrabold text-xs transition';
+                btn203.className = 'py-2 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            } else {
+                btn203.className = 'py-2 px-3 rounded-xl bg-tlcyan-400 text-lab-950 font-extrabold text-xs transition';
+                btn205.className = 'py-2 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            }
+
+            if (isoBadge) {
+                isoBadge.innerHTML = `Hạt nhân: <span class="text-tlemerald-300 font-bold">81p⁺</span> • <span class="text-slate-200 font-bold">${neutrons}n⁰</span> <span class="text-tlamber-300">(²⁰⁵Tl / ²⁰³Tl: ²⁰${iso}Tl)</span>`;
+            }
+            if (legendN) {
+                legendN.textContent = String(neutrons);
+            }
+        }
+
+        function setAtomOxState(state) {
+            atomOxState = state;
+            const btn0 = document.getElementById('stateTl0Btn');
+            const btn1 = document.getElementById('stateTl1Btn');
+            const btn3 = document.getElementById('stateTl3Btn');
+
+            btn0.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            btn1.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+            btn3.className = 'py-2 px-2 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+
+            const badge = document.getElementById('atomStateBadge');
+            const liveCount = document.getElementById('liveElectronCountText');
+            const shellPCount = document.getElementById('shellPCount');
+            const expl = document.getElementById('atomStateExplanation');
+
+            if (state === 'TL0') {
+                btn0.className = 'py-2 px-2 rounded-xl bg-tlcyan-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Trung hòa Tl⁰ (81e⁻ • [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹)';
+                badge.className = 'text-tlcyan-300 font-bold';
+                liveCount.textContent = 'Tổng: 81e⁻';
+                shellPCount.textContent = '3';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-tlemerald-400 mr-1"></i><strong>Tl⁰</strong> có 81e⁻ ([Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹). Khi chuyển sang <strong>Tl⁺</strong> (80e⁻), electron <span class="font-mono">6p¹</span> tách ra dễ dàng, còn cặp <span class="font-mono">6s²</span> bị co kéo tương đối tính nên khó tách hơn, chỉ tách khi lên <strong>Tl³⁺</strong> (78e⁻).`;
+            } else if (state === 'TL1') {
+                btn1.className = 'py-2 px-2 rounded-xl bg-tlamber-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Ion Tl⁺ (80e⁻ • Mất 6p¹, giữ cặp trơ 6s²)';
+                badge.className = 'text-tlamber-300 font-bold';
+                liveCount.textContent = 'Tổng: 80e⁻';
+                shellPCount.textContent = '2';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-tlamber-300 mr-1"></i>Ion <strong>Tl⁺</strong> (80e⁻) mất electron <span class="font-mono">6p¹</span> nhưng giữ lại cặp electron <span class="font-mono">6s²</span> (hiệu ứng cặp trơ), khiến hóa học của Tl⁺ bền vững hơn nhiều so với Tl³⁺.`;
+            } else if (state === 'TL3') {
+                btn3.className = 'py-2 px-2 rounded-xl bg-tlviolet-400 text-lab-950 font-extrabold text-xs transition';
+                badge.textContent = 'Trạng thái: Ion Tl³⁺ (78e⁻ • Mất đủ 6s²6p¹)';
+                badge.className = 'text-tlviolet-300 font-bold';
+                liveCount.textContent = 'Tổng: 78e⁻';
+                shellPCount.textContent = '0';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-tlviolet-300 mr-1"></i>Ion <strong>Tl³⁺</strong> (78e⁻) tách cả cặp <span class="font-mono">6s²</span> và <span class="font-mono">6p¹</span>; do năng lượng ion hóa bậc cao lớn, hợp chất Tl(III) có tính oxi hóa mạnh và dễ bị khử về Tl(I).`;
+            }
+        }
+
+        function drawAtom() {
+            const w = atomCanvas.width;
+            const h = atomCanvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+            const maxRadius = Math.min(w, h) * 0.43;
+            const baseStep = maxRadius / shells.length;
+
+            atomCtx.clearRect(0, 0, w, h);
+
+            const target6p1 = (atomOxState === 'TL1' || atomOxState === 'TL3') ? 1 : 0;
+            const target6s2 = (atomOxState === 'TL3') ? 1 : 0;
+            eject6p1 += (target6p1 - eject6p1) * 0.08;
+            eject6s2 += (target6s2 - eject6s2) * 0.08;
+
+            // Hào quang hạt nhân
+            const nucGrad = atomCtx.createRadialGradient(cx, cy, 2, cx, cy, 42);
+            nucGrad.addColorStop(0, 'rgba(16, 185, 129, 0.5)');
+            nucGrad.addColorStop(0.6, 'rgba(6, 182, 212, 0.2)');
+            nucGrad.addColorStop(1, 'rgba(7, 11, 18, 0)');
+            atomCtx.fillStyle = nucGrad;
+            atomCtx.beginPath();
+            atomCtx.arc(cx, cy, 42, 0, Math.PI * 2);
+            atomCtx.fill();
+
+            // Dao động nhiệt các hạt proton & neutron trong hạt nhân
+            const tSec = performance.now() * 0.005;
+            nucleons.forEach(n => {
+                const vibX = Math.cos(tSec + n.phase) * 1.15;
+                const vibY = Math.sin(tSec * 1.2 + n.phase) * 1.15;
+                atomCtx.fillStyle = n.isProton ? '#34d399' : '#cbd5e1';
+                atomCtx.beginPath();
+                atomCtx.arc(cx + n.dx + vibX, cy + n.dy + vibY, 3.6, 0, Math.PI * 2);
+                atomCtx.fill();
+            });
+
+            // Vẽ 6 quỹ đạo & 81 electron
+            shells.forEach((shell, sIdx) => {
+                const r = baseStep * (sIdx + 1.15);
+
+                if (showAtomLabels) {
+                    atomCtx.beginPath();
+                    atomCtx.arc(cx, cy, r, 0, Math.PI * 2);
+                    if (shell.isValenceP) {
+                        atomCtx.strokeStyle = 'rgba(251, 191, 36, 0.42)';
+                        atomCtx.lineWidth = 1.5;
+                        atomCtx.setLineDash([5, 4]);
+                    } else {
+                        atomCtx.strokeStyle = 'rgba(148, 163, 184, 0.18)';
+                        atomCtx.lineWidth = 1;
+                        atomCtx.setLineDash([]);
+                    }
+                    atomCtx.stroke();
+                    atomCtx.setLineDash([]);
+
+                    atomCtx.fillStyle = shell.isValenceP ? '#fcd34d' : '#94a3b8';
+                    atomCtx.font = 'bold 11px JetBrains Mono';
+                    atomCtx.textAlign = 'center';
+                    atomCtx.fillText(shell.name, cx, cy - r - 4);
+                }
+
+                for (let i = 0; i < shell.count; i++) {
+                    const angle = (i / shell.count) * Math.PI * 2 + atomAngleOffset * shell.speed * 40;
+
+                    // Trên lớp P có 3 electron hóa trị: 2e cặp trơ 6s2 và 1e 6p1
+                    const is6pElectron = shell.isValenceP && (i === 0);
+                    const is6sElectron = shell.isValenceP && (i === 1 || i === 2);
+
+                    let ejectFactor = 0;
+                    let dotColor = shell.color;
+                    let glowColor = 'rgba(251, 191, 36, 0.9)';
+                    let labelText = '';
+
+                    if (is6pElectron) {
+                        ejectFactor = eject6p1;
+                        dotColor = '#67e8f9';
+                        glowColor = 'rgba(34, 211, 238, 0.95)';
+                        labelText = eject6p1 > 0.5 ? '-6p¹' : '6p¹';
+                    } else if (is6sElectron) {
+                        ejectFactor = eject6s2;
+                        dotColor = '#fcd34d';
+                        glowColor = 'rgba(251, 191, 36, 0.95)';
+                        if (i === 1) labelText = eject6s2 > 0.5 ? '-6s²' : '6s²';
+                    }
+
+                    const isValence = shell.isValenceP;
+                    const extraDist = ejectFactor * 115;
+                    const alphaVal = isValence ? Math.max(0.12, 1 - ejectFactor * 0.88) : 1;
+
+                    const ex = cx + Math.cos(angle) * (r + extraDist);
+                    const ey = cy + Math.sin(angle) * (r + extraDist);
+
+                    atomCtx.globalAlpha = alphaVal;
+
+                    if (isValence && highlightValence) {
+                        const glow = atomCtx.createRadialGradient(ex, ey, 1, ex, ey, 15);
+                        glow.addColorStop(0, glowColor);
+                        glow.addColorStop(1, 'rgba(7, 11, 18, 0)');
+                        atomCtx.fillStyle = glow;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 15, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        atomCtx.fillStyle = dotColor;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 5.2, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        if (showAtomLabels && labelText) {
+                            atomCtx.fillStyle = dotColor;
+                            atomCtx.font = 'bold 10px JetBrains Mono';
+                            atomCtx.fillText(labelText, ex + 16, ey - 8);
+                        }
+                    } else {
+                        atomCtx.fillStyle = shell.color;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 3, 0, Math.PI * 2);
+                        atomCtx.fill();
+                    }
+
+                    atomCtx.globalAlpha = 1;
+                }
+            });
+
+            if (atomRunning) {
+                atomAngleOffset += 0.015 * atomSpeed;
+            }
+            requestAnimationFrame(drawAtom);
+        }
+
+        // Sự kiện nút điều khiển mô hình nguyên tử
+        document.getElementById('highlightValenceBtn').addEventListener('click', () => {
+            highlightValence = !highlightValence;
+            document.getElementById('highlightValenceLabel').textContent = highlightValence ? 'Soi 6s² 6p¹' : 'Bật soi 6s² 6p¹';
+        });
+
+        document.getElementById('toggleLabelsBtn').addEventListener('click', () => {
+            showAtomLabels = !showAtomLabels;
+            document.getElementById('toggleLabelsLabel').textContent = showAtomLabels ? 'Ẩn nhãn K-P' : 'Hiện nhãn K-P';
+        });
+
+        document.getElementById('toggleAtomBtn').addEventListener('click', () => {
+            atomRunning = !atomRunning;
+            document.getElementById('toggleAtomText').textContent = atomRunning ? 'Pause quỹ đạo' : 'Play quỹ đạo';
+            document.getElementById('toggleAtomIcon').className = atomRunning ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        });
+
+        document.getElementById('atomSpeedSlider').addEventListener('input', (e) => {
+            atomSpeed = parseFloat(e.target.value);
+            document.getElementById('atomSpeedVal').textContent = atomSpeed.toFixed(1) + 'x';
+        });
+
+
+        /* =========================================================================
+           2. BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C -> 1800°C, HCP -> BCC -> LỎNG -> KHÍ)
+           ========================================================================= */
+        const phaseCanvas = document.getElementById('phaseCanvas');
+        const phaseCtx = phaseCanvas.getContext('2d');
+        const tempSlider = document.getElementById('tempSlider');
+        let currentTemp = 20;
+        let phaseParticles = [];
+
+        function initPhaseParticles() {
+            const rect = phaseCanvas.parentElement.getBoundingClientRect();
+            phaseCanvas.width = rect.width;
+            phaseCanvas.height = rect.height;
+
+            phaseParticles = [];
+            const cols = 10;
+            const rows = 5;
+            const spacingX = 28;
+            const spacingY = 25;
+            const startX = (phaseCanvas.width - (cols - 1) * spacingX) / 2;
+            const startY = phaseCanvas.height - 142;
+
+            for (let r = 0; r < rows; r++) {
+                const offset = (r % 2 === 1) ? spacingX * 0.45 : 0;
+                for (let c = 0; c < cols; c++) {
+                    const homeX = startX + c * spacingX + offset - spacingX * 0.2;
+                    const homeY = startY + r * spacingY;
+                    phaseParticles.push({
+                        homeX, homeY,
+                        x: homeX, y: homeY,
+                        vx: (Math.random() - 0.5) * 2.2,
+                        vy: (Math.random() - 0.5) * 2.2
+                    });
+                }
+            }
+        }
+
+        function setTemp(val) {
+            tempSlider.value = val;
+            updateTempUI(val);
+        }
+
+        function updateTempUI(temp) {
+            currentTemp = parseInt(temp);
+            document.getElementById('tempDisplay').textContent = currentTemp;
+            document.getElementById('kelvinDisplay').textContent = Math.round(currentTemp + 273.15);
+
+            const badge = document.getElementById('phaseBadge');
+            const desc = document.getElementById('phaseDescOverlay');
+
+            if (currentTemp < 234) {
+                badge.textContent = 'THỂ RẮN (MẠNG HCP)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-tlemerald-500/15 text-tlemerald-300 border border-tlemerald-400/40';
+                desc.textContent = `Ở ${currentTemp}°C (< 234°C), Thallium ở thể rắn với mạng tinh thể lục giác xếp chặt (HCP) đặc trưng ở nhiệt độ thường.`;
+            } else if (currentTemp < 304) {
+                badge.textContent = 'THỂ RẮN (CHUYỂN PHA BCC)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-tlcyan-500/20 text-tlcyan-300 border border-tlcyan-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (234°C – 304°C), mạng tinh thể chuyển sang lập phương tâm khối (BCC) trước khi nóng chảy ở 304°C.`;
+            } else if (currentTemp < 1473) {
+                badge.textContent = 'THỂ LỎNG (KIM LOẠI LỎNG)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-tlamber-500/20 text-tlamber-300 border border-tlamber-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (304°C – 1473°C), Thallium nóng chảy thành chất lỏng kim loại nặng chuyển động tự do.`;
+            } else {
+                badge.textContent = 'THỂ KHÍ (HƠI THALLIUM)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-tlrose-500/20 text-tlrose-400 border border-tlrose-500/50';
+                desc.textContent = `Ở ${currentTemp}°C (≥ 1473°C), Thallium sôi và hóa hơi, các nguyên tử bay hỗn loạn khắp buồng chứa.`;
+            }
+        }
+
+        function drawPhaseSimulation() {
+            const w = phaseCanvas.width;
+            const h = phaseCanvas.height;
+            phaseCtx.clearRect(0, 0, w, h);
+
+            const isSolid = currentTemp < 304;
+            const isLiquid = currentTemp >= 304 && currentTemp < 1473;
+            const isGas = currentTemp >= 1473;
+
+            if (isLiquid) {
+                const liqGrad = phaseCtx.createLinearGradient(0, h - 115, 0, h);
+                liqGrad.addColorStop(0, 'rgba(16, 185, 129, 0.14)');
+                liqGrad.addColorStop(1, 'rgba(6, 182, 212, 0.34)');
+                phaseCtx.fillStyle = liqGrad;
+                phaseCtx.fillRect(0, h - 110, w, 110);
+            }
+
+            phaseParticles.forEach(p => {
+                if (isSolid) {
+                    const ratio = Math.max(0.05, (currentTemp + 200) / 504);
+                    const vib = 0.25 + ratio * 2.1;
+                    p.x = p.homeX + (Math.random() - 0.5) * vib;
+                    p.y = p.homeY + (Math.random() - 0.5) * vib;
+                } else if (isLiquid) {
+                    const speed = 1.2 + ((currentTemp - 304) / 1169) * 3.0;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 18 || p.x > w - 18) p.vx *= -1;
+                    if (p.y < h - 105 || p.y > h - 15) p.vy *= -1;
+                    if (p.y < h - 105) p.y = h - 102;
+                } else if (isGas) {
+                    const speed = 4.8;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 15 || p.x > w - 15) p.vx *= -1;
+                    if (p.y < 15 || p.y > h - 50) p.vy *= -1;
+                }
+
+                // Hạt nguyên tử Thallium ánh bạc pha xanh ngọc
+                const grad = phaseCtx.createRadialGradient(p.x - 2, p.y - 2, 1, p.x, p.y, 8);
+                grad.addColorStop(0, '#ecfdf5');
+                grad.addColorStop(0.55, '#a7f3d0');
+                grad.addColorStop(1, '#047857');
+
+                phaseCtx.fillStyle = grad;
+                phaseCtx.beginPath();
+                phaseCtx.arc(p.x, p.y, 7.5, 0, Math.PI * 2);
+                phaseCtx.fill();
+            });
+
+            requestAnimationFrame(drawPhaseSimulation);
+        }
+
+        tempSlider.addEventListener('input', (e) => updateTempUI(e.target.value));
+
+
+        /* =========================================================================
+           3. PHÒNG THÍ NGHIỆM THALLIUM 3 CHẾ ĐỘ TƯƠNG TÁC
+           ========================================================================= */
+        const tlLabCanvas = document.getElementById('tlLabCanvas');
+        const tlLabCtx = tlLabCanvas.getContext('2d');
+
+        let tlLabMode = 1; // 1: Quang phổ 535.0 nm, 2: Cặp trơ +1 / +3 & TlI vàng, 3: NaI(Tl) & Tl-Hg
+
+        // Trạng thái Chế độ 1 (Quang phổ vạch xanh lục 535.0 nm)
+        let flameBoost = true;
+
+        // Trạng thái Chế độ 2 (Hiệu ứng cặp trơ +1 / +3 & kết tủa vàng TlI)
+        let inertPairMode = 'PLUS1'; // 'PLUS1' (Tl+ bền, cặp 6s2 trơ) hoặc 'PLUS3' (Tl3+ oxi hóa mạnh)
+        let tliPrecipitated = false;
+        let tliParticles = [];
+
+        // Trạng thái Chế độ 3 (Tinh thể nhấp nháy NaI(Tl) hấp thụ gamma/X phát sáng & Tl-Hg)
+        let scintillationFlashes = [];
+        let showTlHgThermometer = false;
+
+        function resizeTlLabCanvas() {
+            const rect = tlLabCanvas.parentElement.getBoundingClientRect();
+            tlLabCanvas.width = rect.width;
+            tlLabCanvas.height = rect.height;
+        }
+
+        function selectTlLabMode(mode) {
+            tlLabMode = mode;
+
+            [1, 2, 3].forEach(idx => {
+                const btn = document.getElementById(`tlLabBtn${idx}`);
+                if (idx === mode) {
+                    btn.className = 'py-3 px-4 rounded-xl bg-tlemerald-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-tlemerald-500/20';
+                } else {
+                    btn.className = 'py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2';
+                }
+            });
+
+            const sub = document.getElementById('tlLabSubtitle');
+            const eq = document.getElementById('tlLabEquation');
+            const status = document.getElementById('tlLabStatus');
+            const subStatus = document.getElementById('tlLabSubStatus');
+            const actions = document.getElementById('tlLabActions');
+            const expl = document.getElementById('tlLabExplanation');
+
+            if (mode === 1) {
+                sub.textContent = 'PHÁT XẠ QUANG PHỔ NGUYÊN TỬ THALLIUM TRÊN NGỌN LỬA KHÍ';
+                eq.innerHTML = `<span class="text-tlemerald-300">Tl* (trạng thái kích thích)</span> → <span class="text-white">Tl (trạng thái cơ bản)</span> + <span class="text-emerald-300">Photon λ = 535.0 nm (Xanh lục rực rỡ)</span>`;
+                status.textContent = flameBoost ? 'Ngọn lửa Thallium phát sáng xanh lục • Vạch 535.0 nm' : 'Cường độ kích thích tiêu chuẩn • Vạch 535.0 nm';
+                status.className = 'text-tlemerald-300 font-bold';
+                subStatus.textContent = 'Từ tiếng Hy Lạp "thallos" (chồi non xanh tươi) • Kèm vạch 377.6 nm & 655.0 nm.';
+
+                actions.innerHTML = `
+                    <button onclick="toggleFlameBoost()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-tlemerald-400 to-tlcyan-400 hover:from-tlemerald-300 hover:to-tlcyan-300 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-fire"></i> <span id="flameBtnText">${flameBoost ? 'Giảm cường độ kích thích' : 'Tăng cường độ vạch 535.0 nm'}</span>
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-tlemerald-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích quang phổ 535.0 nm:</strong> Khi nguyên tử Thallium được kích thích trên ngọn lửa khí, chuyển dịch electron phát xạ photon mạnh ở bước sóng <strong>535.0 nm</strong> (vùng xanh lục sáng chói), tạo nên sắc xanh đặc trưng và giúp William Crookes nhận diện nguyên tố mới vào năm 1861; trên phổ kế cũng ghi nhận các vạch tham chiếu như <strong>377.6 nm</strong> (tử ngoại/tím) và <strong>655.0 nm</strong> (đỏ).`;
+            } else if (mode === 2) {
+                sub.textContent = 'HIỆU ỨNG CẶP TRƠ 6s² • ƯU THẾ BỀN VỮNG CỦA Tl⁺ SO VỚI Tl³⁺ & KẾT TỦA TlI';
+                eq.innerHTML = `<span class="text-tlamber-300">Tl⁺ (6s², bền)</span> + <span class="text-white">I⁻</span> → <span class="text-amber-300">TlI↓ (Kết tủa vàng)</span> • <span class="text-tlviolet-300">Tl³⁺ (Oxi hóa mạnh)</span>`;
+                status.textContent = inertPairMode === 'PLUS1'
+                    ? 'Trạng thái Tl⁺: Cặp electron 6s² trơ bền vững (Ưu thế hóa học)'
+                    : 'Trạng thái Tl³⁺: Mức +3 có tính oxi hóa mạnh (Nhóm 13: Al, Ga, In, Tl)';
+                status.className = inertPairMode === 'PLUS1' ? 'text-tlamber-300 font-bold' : 'text-tlviolet-300 font-bold';
+                subStatus.textContent = tliPrecipitated
+                    ? 'Đã tạo kết tủa vàng thallium(I) iodide (TlI) trong dung dịch.'
+                    : 'So sánh với Al, Ga, In cùng nhóm 13: xuống dưới chu kỳ 6, mức +1 bền lên rõ rệt.';
+
+                actions.innerHTML = `
+                    <button onclick="setInertPairMode('PLUS1')" class="px-4 py-2.5 rounded-xl ${inertPairMode === 'PLUS1' ? 'bg-tlamber-400 text-lab-950' : 'bg-lab-800 text-slate-200 border border-lab-600'} font-extrabold text-xs sm:text-sm transition">
+                        Mức +1 (Cặp trơ 6s²)
+                    </button>
+                    <button onclick="setInertPairMode('PLUS3')" class="px-4 py-2.5 rounded-xl ${inertPairMode === 'PLUS3' ? 'bg-tlviolet-400 text-lab-950' : 'bg-lab-800 text-slate-200 border border-lab-600'} font-extrabold text-xs sm:text-sm transition">
+                        Mức +3 (Oxi hóa mạnh)
+                    </button>
+                    <button onclick="triggerTliPrecipitation()" class="px-4 py-2.5 rounded-xl bg-tlemerald-400 hover:bg-tlemerald-300 text-lab-950 font-extrabold text-xs sm:text-sm transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-droplet"></i> Tạo kết tủa vàng TlI
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-tlamber-300"><i class="fa-solid fa-vial mr-1"></i>Hiệu ứng cặp trơ & So sánh nhóm 13:</strong> Trong nhóm 13 (<strong>Al, Ga, In, Tl</strong>), mức oxi hóa +3 đặc trưng cho Al và Ga, nhưng khi tới <strong>Tl</strong> ở chu kỳ 6, cặp <span class="font-mono">6s²</span> kém tham gia liên kết hơn khiến <strong>Tl⁺</strong> bền vững hơn và tạo muối ít tan màu vàng đặc trưng <strong>TlI</strong> khi gặp ion iodua <span class="font-mono">I⁻</span>.`;
+            } else if (mode === 3) {
+                sub.textContent = 'TINH THỂ NHẤP NHÁY NaI(Tl) PHÁT QUANG BỨC XẠ & HỢP KIM NHIỆT ĐỘ THẤP Tl–Hg';
+                eq.innerHTML = `<span class="text-tlrose-400">Tia γ / Tia X</span> → <span class="text-tlcyan-300">Tinh thể NaI(Tl)</span> → <span class="text-tlemerald-300">Xung sáng nhấp nháy</span> • <span class="text-tlamber-300">Tl–Hg (~ -60 °C)</span>`;
+                status.textContent = showTlHgThermometer
+                    ? 'Nhiệt kế / Hợp kim Tl–Hg: Hạ điểm đóng băng tới ~ -60 °C'
+                    : 'Tinh thể nhấp nháy NaI(Tl): Hấp thụ tia γ / X & phát xung sáng';
+                status.className = 'text-tlcyan-300 font-bold';
+                subStatus.textContent = 'Nhấn nút bắn xung tia γ/X để quan sát nhấp nháy trên tinh thể NaI(Tl).';
+
+                actions.innerHTML = `
+                    <button onclick="emitGammaPulse()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-tlcyan-400 to-tlemerald-400 hover:from-tlcyan-300 hover:to-tlemerald-300 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-bolt"></i> Bắn xung tia γ / X vào NaI(Tl)
+                    </button>
+                    <button onclick="toggleTlHgThermometer()" class="px-5 py-2.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-tlamber-300 border border-tlamber-400/45 font-bold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-temperature-low"></i> <span id="tlHgBtnText">${showTlHgThermometer ? 'Quay lại Tinh thể NaI(Tl)' : 'Xem Hợp kim Tl–Hg (~ -60 °C)'}</span>
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-tlcyan-300"><i class="fa-solid fa-radiation mr-1"></i>Nguyên lý NaI(Tl) & Hợp kim Tl–Hg:</strong> Trong tinh thể <strong>NaI(Tl)</strong>, các tâm hoạt hóa Thallium giúp chuyển hóa năng lượng của tia gamma/tia X thành các photon ánh sáng khả kiến hiệu suất cao cho đầu dò đo bức xạ; bên cạnh đó, hợp kim <strong>Tl–Hg</strong> đông đặc ở nhiệt độ thấp (~ -60 °C) phục vụ nhiệt kế đặc biệt.`;
+            }
+        }
+
+        // Hàm Chế độ 1: Điều chỉnh cường độ ngọn lửa xanh lục 535.0 nm
+        function toggleFlameBoost() {
+            flameBoost = !flameBoost;
+            if (tlLabMode === 1) {
+                selectTlLabMode(1);
+            }
+        }
+
+        // Hàm Chế độ 2: Chọn mức +1 (cặp trơ) hoặc +3 & tạo kết tủa vàng TlI
+        function setInertPairMode(mode) {
+            inertPairMode = mode;
+            if (tlLabMode === 2) {
+                selectTlLabMode(2);
+            }
+        }
+
+        function triggerTliPrecipitation() {
+            tliPrecipitated = true;
+            const cx = tlLabCanvas.width * 0.5;
+            const cy = tlLabCanvas.height * 0.45;
+            for (let i = 0; i < 45; i++) {
+                tliParticles.push({
+                    x: cx + (Math.random() - 0.5) * 95,
+                    y: cy - 20 + Math.random() * 25,
+                    vy: 0.7 + Math.random() * 1.4,
+                    vx: (Math.random() - 0.5) * 0.6,
+                    size: 2.5 + Math.random() * 2.5
+                });
+            }
+            if (tlLabMode === 2) {
+                selectTlLabMode(2);
+            }
+        }
+
+        // Hàm Chế độ 3: Bắn xung tia gamma/X vào NaI(Tl) & chuyển đổi sang hợp kim Tl-Hg
+        function emitGammaPulse() {
+            showTlHgThermometer = false;
+            const cx = tlLabCanvas.width * 0.52;
+            const cy = tlLabCanvas.height * 0.48;
+            scintillationFlashes.push({
+                x: cx,
+                y: cy,
+                radius: 8,
+                maxRadius: 95,
+                alpha: 1.0
+            });
+            const btnText = document.getElementById('tlHgBtnText');
+            if (btnText) btnText.textContent = 'Xem Hợp kim Tl–Hg (~ -60 °C)';
+        }
+
+        function toggleTlHgThermometer() {
+            showTlHgThermometer = !showTlHgThermometer;
+            if (tlLabMode === 3) {
+                selectTlLabMode(3);
+            }
+        }
+
+        // Vòng lặp vẽ chính của Phòng thí nghiệm Thallium 3 chế độ
+        function drawTlLab() {
+            const w = tlLabCanvas.width;
+            const h = tlLabCanvas.height;
+            tlLabCtx.clearRect(0, 0, w, h);
+
+            if (tlLabMode === 1) {
+                // --- CHẾ ĐỘ 1: NGỌN LỬA XANH LỤC & QUANG PHỔ VẠCH 535.0 nm ---
+                const flameX = w * 0.25;
+                const baseY = h * 0.63;
+                const fScale = flameBoost ? 1.25 : 0.92;
+
+                // Đế đèn khí
+                tlLabCtx.fillStyle = '#475569';
+                tlLabCtx.beginPath();
+                tlLabCtx.roundRect(flameX - 28, baseY, 56, 14, 4);
+                tlLabCtx.fill();
+
+                // Ngọn lửa xanh lục đặc trưng của Thallium
+                const fGrad = tlLabCtx.createRadialGradient(flameX, baseY - 45 * fScale, 4, flameX, baseY - 45 * fScale, 68 * fScale);
+                fGrad.addColorStop(0, '#ecfdf5');
+                fGrad.addColorStop(0.35, 'rgba(52, 211, 153, 0.92)');
+                fGrad.addColorStop(0.75, 'rgba(16, 185, 129, 0.45)');
+                fGrad.addColorStop(1, 'rgba(16, 185, 129, 0)');
+
+                tlLabCtx.fillStyle = fGrad;
+                tlLabCtx.beginPath();
+                tlLabCtx.moveTo(flameX - 24 * fScale, baseY);
+                tlLabCtx.quadraticCurveTo(flameX - 30 * fScale, baseY - 65 * fScale, flameX, baseY - 105 * fScale);
+                tlLabCtx.quadraticCurveTo(flameX + 30 * fScale, baseY - 65 * fScale, flameX + 24 * fScale, baseY);
+                tlLabCtx.closePath();
+                tlLabCtx.fill();
+
+                tlLabCtx.fillStyle = '#6ee7b7';
+                tlLabCtx.font = 'bold 11px JetBrains Mono';
+                tlLabCtx.textAlign = 'center';
+                tlLabCtx.fillText('NGỌN LỬA Tl (XANH LỤC)', flameX, baseY + 30);
+
+                // Dải phổ phát xạ bên phải với vạch chính 535.0 nm nổi bật
+                const specX = Math.max(w * 0.44, 210);
+                const specW = Math.min(340, w - specX - 30);
+                const specY = h * 0.34;
+                const specH = 74;
+
+                if (specW > 120) {
+                    tlLabCtx.fillStyle = '#070b12';
+                    tlLabCtx.strokeStyle = '#334155';
+                    tlLabCtx.lineWidth = 1.5;
+                    tlLabCtx.beginPath();
+                    tlLabCtx.roundRect(specX, specY, specW, specH, 8);
+                    tlLabCtx.fill();
+                    tlLabCtx.stroke();
+
+                    // Vạch phụ 377.6 nm (tím/UV)
+                    const x377 = specX + specW * 0.16;
+                    tlLabCtx.strokeStyle = '#a855f7';
+                    tlLabCtx.lineWidth = 2;
+                    tlLabCtx.beginPath();
+                    tlLabCtx.moveTo(x377, specY + 6);
+                    tlLabCtx.lineTo(x377, specY + specH - 6);
+                    tlLabCtx.stroke();
+
+                    // Vạch sáng chính 535.0 nm (xanh lục rực rỡ)
+                    const x535 = specX + specW * 0.54;
+                    tlLabCtx.shadowColor = '#10b981';
+                    tlLabCtx.shadowBlur = flameBoost ? 18 : 10;
+                    tlLabCtx.strokeStyle = '#34d399';
+                    tlLabCtx.lineWidth = flameBoost ? 5 : 3.5;
+                    tlLabCtx.beginPath();
+                    tlLabCtx.moveTo(x535, specY + 4);
+                    tlLabCtx.lineTo(x535, specY + specH - 4);
+                    tlLabCtx.stroke();
+                    tlLabCtx.shadowBlur = 0;
+
+                    // Vạch phụ 655.0 nm (đỏ)
+                    const x655 = specX + specW * 0.84;
+                    tlLabCtx.strokeStyle = '#ef4444';
+                    tlLabCtx.lineWidth = 2;
+                    tlLabCtx.beginPath();
+                    tlLabCtx.moveTo(x655, specY + 6);
+                    tlLabCtx.lineTo(x655, specY + specH - 6);
+                    tlLabCtx.stroke();
+
+                    // Nhãn bước sóng 535.0 nm
+                    tlLabCtx.fillStyle = '#6ee7b7';
+                    tlLabCtx.font = 'bold 12px JetBrains Mono';
+                    tlLabCtx.textAlign = 'center';
+                    tlLabCtx.fillText('535.0 nm', x535, specY - 10);
+
+                    tlLabCtx.fillStyle = '#c084fc';
+                    tlLabCtx.font = '10px JetBrains Mono';
+                    tlLabCtx.fillText('377.6nm', x377, specY + specH + 15);
+
+                    tlLabCtx.fillStyle = '#f87171';
+                    tlLabCtx.fillText('655.0nm', x655, specY + specH + 15);
+                }
+
+            } else if (tlLabMode === 2) {
+                // --- CHẾ ĐỘ 2: HIỆU ỨNG CẶP TRƠ +1 / +3 & KẾT TỦA VÀNG TlI ---
+                const cx = w * 0.5;
+                const cy = h * 0.45;
+                const bw = 150;
+                const bh = 135;
+
+                // Cốc phản ứng dung dịch
+                tlLabCtx.fillStyle = inertPairMode === 'PLUS1'
+                    ? 'rgba(251, 191, 36, 0.12)'
+                    : 'rgba(192, 132, 252, 0.14)';
+                tlLabCtx.strokeStyle = inertPairMode === 'PLUS1' ? '#fbbf24' : '#c084fc';
+                tlLabCtx.lineWidth = 2;
+                tlLabCtx.beginPath();
+                tlLabCtx.roundRect(cx - bw / 2, cy - bh / 2, bw, bh, [6, 6, 16, 16]);
+                tlLabCtx.fill();
+                tlLabCtx.stroke();
+
+                tlLabCtx.fillStyle = '#ffffff';
+                tlLabCtx.font = 'bold 15px JetBrains Mono';
+                tlLabCtx.textAlign = 'center';
+                tlLabCtx.fillText(inertPairMode === 'PLUS1' ? 'Tl⁺ (6s² Trơ)' : 'Tl³⁺ (Oxi hóa)', cx, cy - 28);
+
+                tlLabCtx.fillStyle = '#cbd5e1';
+                tlLabCtx.font = '11px JetBrains Mono';
+                tlLabCtx.fillText('Nhóm 13: Al • Ga • In • Tl', cx, cy - 8);
+
+                // Hạt kết tủa vàng TlI rơi lắng xuống đáy cốc
+                for (let i = tliParticles.length - 1; i >= 0; i--) {
+                    const p = tliParticles[i];
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    const floorY = cy + bh / 2 - 12;
+                    if (p.y >= floorY) {
+                        p.y = floorY;
+                        p.vy = 0;
+                        p.vx = 0;
+                    }
+
+                    tlLabCtx.fillStyle = '#facc15';
+                    tlLabCtx.beginPath();
+                    tlLabCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    tlLabCtx.fill();
+                }
+
+                if (tliPrecipitated) {
+                    tlLabCtx.fillStyle = '#fde047';
+                    tlLabCtx.font = 'bold 11px JetBrains Mono';
+                    tlLabCtx.fillText('Kết tủa vàng TlI', cx, cy + bh / 2 + 18);
+                }
+
+            } else if (tlLabMode === 3) {
+                // --- CHẾ ĐỘ 3: TINH THỂ NHẤP NHÁY NaI(Tl) & HỢP KIM Tl–Hg ---
+                const cx = w * 0.5;
+                const cy = h * 0.48;
+
+                if (!showTlHgThermometer) {
+                    // Tia gamma / tia X đi từ bên trái vào tinh thể NaI(Tl)
+                    tlLabCtx.strokeStyle = '#fb7185';
+                    tlLabCtx.lineWidth = 3;
+                    tlLabCtx.setLineDash([7, 5]);
+                    tlLabCtx.beginPath();
+                    tlLabCtx.moveTo(45, cy);
+                    tlLabCtx.lineTo(cx - 55, cy);
+                    tlLabCtx.stroke();
+                    tlLabCtx.setLineDash([]);
+
+                    tlLabCtx.fillStyle = '#fda4af';
+                    tlLabCtx.font = 'bold 11px JetBrains Mono';
+                    tlLabCtx.textAlign = 'left';
+                    tlLabCtx.fillText('Tia γ / X', 48, cy - 12);
+
+                    // Tinh thể NaI(Tl) ở trung tâm
+                    tlLabCtx.fillStyle = 'rgba(34, 211, 238, 0.22)';
+                    tlLabCtx.strokeStyle = '#22d3ee';
+                    tlLabCtx.lineWidth = 2.5;
+                    tlLabCtx.beginPath();
+                    tlLabCtx.roundRect(cx - 55, cy - 55, 110, 110, 14);
+                    tlLabCtx.fill();
+                    tlLabCtx.stroke();
+
+                    tlLabCtx.fillStyle = '#ffffff';
+                    tlLabCtx.font = 'bold 14px JetBrains Mono';
+                    tlLabCtx.textAlign = 'center';
+                    tlLabCtx.fillText('NaI(Tl)', cx, cy + 4);
+
+                    // Vòng xung sáng nhấp nháy khi hấp thụ bức xạ
+                    for (let i = scintillationFlashes.length - 1; i >= 0; i--) {
+                        const fl = scintillationFlashes[i];
+                        fl.radius += 3.2;
+                        fl.alpha -= 0.025;
+                        if (fl.alpha <= 0) {
+                            scintillationFlashes.splice(i, 1);
+                            continue;
+                        }
+                        tlLabCtx.strokeStyle = `rgba(110, 231, 183, ${fl.alpha})`;
+                        tlLabCtx.lineWidth = 3;
+                        tlLabCtx.beginPath();
+                        tlLabCtx.arc(fl.x, fl.y, fl.radius, 0, Math.PI * 2);
+                        tlLabCtx.stroke();
+                    }
+
+                    tlLabCtx.fillStyle = '#6ee7b7';
+                    tlLabCtx.font = 'bold 11px JetBrains Mono';
+                    tlLabCtx.fillText('Xung sáng nhấp nháy → Đầu dò bức xạ', cx, cy + 78);
+
+                } else {
+                    // Mô phỏng thang nhiệt độ hợp kim Tl–Hg (~ -60 °C)
+                    const barX = cx - 130;
+                    const barY = cy - 12;
+                    const barW = 260;
+                    const barH = 24;
+
+                    tlLabCtx.fillStyle = '#1e293b';
+                    tlLabCtx.beginPath();
+                    tlLabCtx.roundRect(barX, barY, barW, barH, 12);
+                    tlLabCtx.fill();
+
+                    // Cột chất lỏng hợp kim Tl–Hg kéo dài tới mốc ~ -60 °C
+                    tlLabCtx.fillStyle = '#22d3ee';
+                    tlLabCtx.beginPath();
+                    tlLabCtx.roundRect(barX, barY, barW * 0.42, barH, 12);
+                    tlLabCtx.fill();
+
+                    tlLabCtx.fillStyle = '#fcd34d';
+                    tlLabCtx.font = 'bold 13px JetBrains Mono';
+                    tlLabCtx.textAlign = 'center';
+                    tlLabCtx.fillText('HỢP KIM Tl–Hg • ĐÔNG ĐẶC ~ -60 °C', cx, cy - 28);
+
+                    tlLabCtx.fillStyle = '#cbd5e1';
+                    tlLabCtx.font = '11px JetBrains Mono';
+                    tlLabCtx.fillText('Thấp hơn thủy ngân nguyên chất (~ -38.8 °C)', cx, cy + 44);
+                }
+            }
+
+            requestAnimationFrame(drawTlLab);
+        }
+
+
+        /* =========================================================================
+           KHỞI CHẠY TẤT CẢ MÔ HÌNH KHI TẢI XONG TRANG
+           ========================================================================= */
+        window.addEventListener('resize', () => {
+            resizeAtomCanvas();
+            initPhaseParticles();
+            resizeTlLabCanvas();
+        });
+
+        window.onload = function () {
+            resizeAtomCanvas();
+            setIsotope('205');
+            setAtomOxState('TL0');
+            drawAtom();
+
+            initPhaseParticles();
+            updateTempUI(20);
+            drawPhaseSimulation();
+
+            resizeTlLabCanvas();
+            selectTlLabMode(1);
+            drawTlLab();
+        };
+    </script>
+</body>
+</html>
